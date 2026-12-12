@@ -5,7 +5,7 @@ scripts/github.txt, or .setup/scripts/project.R instead. -->
 
 # ijapesigan/rarch
 
-Updated 2026-12-08 04:40:13 UTC.
+Updated 2026-12-12 18:07:04 UTC.
 
 <!-- badges: start -->
 [![Make Project](https://github.com/ijapesigan/docker-rarch/actions/workflows/make.yml/badge.svg)](https://github.com/ijapesigan/docker-rarch/actions/workflows/make.yml)
