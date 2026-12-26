@@ -23,7 +23,13 @@ bash openmx_sys.sh
 bash dynr_sys.sh
 bash rproject.sh
 bash tinytex.sh
+# arrow: take the prebuilt libarrow (NOT_CRAN and LIBARROW_BINARY are
+# read by arrow's configure). Its source build fails: the bundled Boost
+# does not configure with Arch's CMake
+export NOT_CRAN=true
+export LIBARROW_BINARY=true
 bash install-cran.sh
+unset NOT_CRAN LIBARROW_BINARY
 bash openmx.sh
 bash dynr.sh
 bash install-github.sh
